@@ -84,7 +84,7 @@ class PartyRoom extends Room<PartyState> {
       const spawn: Record<Zone, [number, number, number]> = {
         Plaza:[0,0,0], Campfire:[10,0,10], Cinema:[-12,0,8], 'Food Court':[12,0,-10], 'DJ Stage':[-10,0,-10]
       };
-      [p.x,p.y,p.z] = spawn[data.zone];
+      [p.x,p.y,p.z] = spawn[data.zone as Zone];
     });
     this.onMessage('chat', (client, data: any) => {
       const p = this.state.players.get(client.sessionId); if (!p) return;

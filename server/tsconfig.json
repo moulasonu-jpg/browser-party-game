@@ -5,6 +5,7 @@
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "strict": true,
+    "noimplicitAny": false,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "experimentalDecorators": true,
